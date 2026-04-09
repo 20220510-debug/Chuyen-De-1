@@ -44,7 +44,8 @@
         <option value="published" {{ old('status')=='published'?'selected':'' }}>Xuất bản</option>
     </select>
 </div>
-
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="phone" placeholder="SĐT">
 <button class="btn btn-success">Thêm khóa học</button>
 
 </form>

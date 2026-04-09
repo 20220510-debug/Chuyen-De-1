@@ -6,6 +6,7 @@ use App\Models\Course;
 use App\Http\Requests\CourseRequest;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
+use App\Models\Student;
 
 class CourseController extends Controller
 {
