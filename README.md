@@ -85,7 +85,7 @@ course-manager/
 ⚙️ XAMPP (Local server)
 ▶️ How to Run
 1. Clone repository
-git clone https://github.com/NguyenVuong814/course-manager.git
+git clone https://github.com/20220510-debug/KTCD1
 cd course-manager
 2. Install dependencies
 composer install
